@@ -23,26 +23,31 @@ def contador(a=0, b = False, c = False):
 
 def controlePrincipal():
 
-    while True:
+    try: 
+        
+        while True:
 
-        a = menuPrincipal()
+            a = menuPrincipal()
 
-        match a:
+            match a:
 
-            case "1":
-                b = float(input("Digite quanto deseja adicionar: "))
-                contador(b)
+                case "1":
+                    b = float(input("Digite quanto deseja adicionar: "))
+                    contador(b)
 
-            case "2":
-                b = float("Digite quanto deseja adicionar:  ")
-                contador(b, True)
+                case "2":
+                    b = float("Digite quanto deseja adicionar:  ")
+                    contador(b, True)
 
-            case "3":
-                contador(c=True)
+                case "3":
+                    contador(c=True)
 
-            case "0":
-                return
+                case "0":
+                    return
 
-            case _:
-                print("Opção Inválida!!!")
+                case _:
+                    print("Opção Inválida!!!")
 
+    except KeyboardInterrupt:
+        print("\nINTERROMPENDO SSITEMA!!!")
+            
