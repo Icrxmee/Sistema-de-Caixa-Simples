@@ -1,4 +1,5 @@
 from interfacee.interface import *
+from time import sleep
 
 d = 0
 
@@ -36,10 +37,11 @@ def controlePrincipal():
                     contador(b)
 
                 case "2":
-                    b = float("Digite quanto deseja adicionar:  ")
-                    contador(b, True)
+                    b = float(input("Digite quanto deseja retirar:  "))
+                    contador(b, b=True)
 
                 case "3":
+                    sleep(1)
                     contador(c=True)
 
                 case "0":
